@@ -22,7 +22,7 @@ The code for these two projects is not public.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [SecureChat](https://github.com/EngHusseinAkil/SecureChat) | End-to-end encrypted desktop chat with groups, photos and voice messages. Cryptography course project. | Python, TCP sockets |
+| [SecureChat](https://github.com/EngHusseinAkil/SecureChat) | End-to-end encrypted desktop chat with groups, photos and voice messages. Individual cryptography course project. | Python, TCP sockets |
 | [GlucoTime](https://github.com/EngHusseinAkil/GlucoTime) | Android app for logging glucose readings and setting reminders, in English and Arabic. Not medical advice. | Kotlin, Jetpack Compose, Room |
 | [AI-Network-Security](https://github.com/EngHusseinAkil/AI-Network-Security) | Research prototype that turns network metadata into alerts for a person to review. | Python, Flask, scikit-learn |
 | [AgencyAI](projects/agencyai.md) | Point-of-sale and business management system. Still in development. | FastAPI, PostgreSQL, React, TypeScript |
