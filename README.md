@@ -10,10 +10,10 @@ I work on **AI and software engineering**: training and testing machine learning
 
 ## University research (Fall 2026)
 
-**Drone detection with FMCW radar and deep learning** (team of four)
+**Drone detection with FMCW radar and deep learning** (team of four)<br>
 We built a MATLAB scene simulator, generated 14,640 labelled radar maps and trained a small neural network. On 1,200 unseen maps it found 93.5% of drones at 1.0 to 1.5 km, and 33.0% across 1.0 to 3.5 km. Simulation only so far.
 
-**AI-driven attack detection in SDN/NFV networks** (final-year project, Phase I, team of five)
+**AI-driven attack detection in SDN/NFV networks** (final-year project, Phase I, team of five)<br>
 I work on the AI detection part with two teammates. We compared seven classifiers on 2.83 million flow records. The best reached 99.78% F1 on validation, but the models did not transfer to a second dataset, so we built a detector that looks at one minute of traffic at a time. Phase II will connect it to an SDN controller in an isolated lab.
 
 The code for these two projects is not public.
